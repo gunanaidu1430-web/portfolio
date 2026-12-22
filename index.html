@@ -6,59 +6,61 @@
   <title>Guna Shekhar Rangineedi — Java Developer &amp; AI/ML Builder</title>
   <meta
     name="description"
-    content="Interactive developer portfolio of Guna Shekhar Rangineedi — Java, Spring Boot, REST APIs, React, PostgreSQL, and Deep Learning."
+    content="Solo Leveling-inspired developer portfolio of Guna Shekhar Rangineedi — Java, Spring Boot, REST APIs, React, PostgreSQL, and Deep Learning."
   />
   <meta property="og:title" content="Guna Shekhar Rangineedi — Developer Portfolio" />
   <meta
     property="og:description"
-    content="Building at the intersection of backend engineering and intelligence. Live projects: LOKA, LifeSpan AI, Studio Amara & Nani's Wisdom API."
+    content="Java Developer | Spring Boot &amp; AI/ML. Live projects: LOKA, LifeSpan AI, Studio Amara & Nani's Wisdom API."
   />
   <meta property="og:type" content="website" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050816'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='sans-serif' font-size='26' font-weight='800' fill='%23818cf8'%3EGR%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23030612' stroke='%2322d3ee' stroke-width='3'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' font-family='sans-serif' font-size='26' font-weight='800' fill='%2322d3ee'%3EGR%3C/text%3E%3C/svg%3E"
   />
 </head>
 <body>
-  <!-- ===== Cinematic Preloader (00 -> 100) ===== -->
+  <!-- ===== SYSTEM BOOT PRELOADER (00 -> 100) ===== -->
   <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader-inner">
-      <div class="preloader-num" id="preloader-num">00</div>
+    <div class="preloader-window">
+      <div class="sys-win-label">[ SYSTEM NOTIFICATION ]</div>
+      <div class="preloader-num"><span id="preloader-num">00</span><small>%</small></div>
       <div class="preloader-bar"><span id="preloader-fill"></span></div>
-      <p class="preloader-caption">INITIALIZING PORTFOLIO</p>
+      <p class="preloader-caption">AWAKENING PLAYER PROFILE...</p>
     </div>
   </div>
 
-  <!-- ===== Animated Starfield Canvas ===== -->
+  <!-- ===== Animated Starfield & Shadow Aura ===== -->
   <canvas id="starfield" aria-hidden="true"></canvas>
   <div class="ambient-orb orb-1" aria-hidden="true"></div>
   <div class="ambient-orb orb-2" aria-hidden="true"></div>
   <div class="ambient-orb orb-3" aria-hidden="true"></div>
+  <div class="scanline-overlay" aria-hidden="true"></div>
 
   <!-- ===== Top Glass Navigation ===== -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="Guna Shekhar Rangineedi">
         <span class="brand-dot"></span>
-        <span>GUNA<span class="brand-dim">.DEV</span></span>
+        <span>GUNA<span class="brand-dim">//DEV</span></span>
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#toolkit">Toolkit</a>
-        <a href="#journey">Journey</a>
-        <a href="#network">Network</a>
-        <a href="#contact" class="nav-pill">Let's Connect</a>
+        <a href="#about">Status</a>
+        <a href="#projects">Quests</a>
+        <a href="#toolkit">Skills</a>
+        <a href="#journey">Records</a>
+        <a href="#network">Portals</a>
+        <a href="#contact" class="nav-pill">[ CONNECT ]</a>
       </nav>
 
       <button
@@ -75,12 +77,12 @@
   </header>
 
   <main id="top">
-    <!-- ===== HERO (Oversized Layered Typography + HUD Cards + Central Glowing Core) ===== -->
+    <!-- ===== HERO — FULL-BODY STANDING SOLO LEVELING PORTRAIT ===== -->
     <section class="hero">
       <div class="hero-stage">
         <p class="hero-kicker reveal">
           <span class="pulse-dot"></span>
-          JAVA DEVELOPER &middot; SPRING BOOT &middot; AI / ML &middot; CLASS OF 2027
+          [ PLAYER : CLASS &mdash; JAVA DEVELOPER &amp; AI/ML BUILDER ]
         </p>
 
         <div class="hero-display-wrap">
@@ -89,142 +91,148 @@
             <span class="mega-line outline-text">RANGINEEDI</span>
           </h1>
 
-          <!-- Floating Glassmorphic HUD Widgets -->
-          <div class="hud-card hud-left float-slow">
+          <!-- Floating System HUD Window (Left) -->
+          <div class="hud-card hud-left sys-frame float-slow">
             <div class="hud-header">
-              <span class="hud-dot violet"></span>
-              <span>backend_api.java</span>
+              <span class="hud-dot cyan"></span>
+              <span>SYSTEM // BACKEND</span>
             </div>
             <div class="hud-body">
               <div class="hud-metric">
                 <span>Spring Boot</span>
-                <strong>3.2</strong>
+                <strong>v3.2</strong>
               </div>
               <div class="hud-bars">
                 <i style="height: 45%"></i>
                 <i style="height: 75%"></i>
                 <i style="height: 60%"></i>
-                <i style="height: 92%"></i>
-                <i style="height: 80%"></i>
+                <i style="height: 96%"></i>
+                <i style="height: 82%"></i>
               </div>
-              <small>JWT Secured &middot; Live on Render</small>
+              <small>JWT AUTH &middot; POSTGRESQL &middot; LIVE</small>
             </div>
           </div>
 
-          <div class="hud-card hud-right float-slower">
+          <!-- Floating System HUD Window (Right) -->
+          <div class="hud-card hud-right sys-frame float-slower">
             <div class="hud-header">
-              <span class="hud-dot cyan"></span>
-              <span>lifespan_model.keras</span>
+              <span class="hud-dot violet"></span>
+              <span>SYSTEM // AI CORE</span>
             </div>
             <div class="hud-body">
               <div class="hud-metric">
-                <span>Neural Net</span>
-                <strong>MLP</strong>
+                <span>Lifespan AI</span>
+                <strong>DNN</strong>
               </div>
               <div class="hud-line-graph" aria-hidden="true">
                 <svg viewBox="0 0 120 34" fill="none">
                   <path d="M2 28 C20 26, 28 10, 48 16 C68 22, 82 6, 118 4" stroke="url(#hg)" stroke-width="2.5" stroke-linecap="round" />
                   <defs>
                     <linearGradient id="hg" x1="0" y1="0" x2="120" y2="0">
-                      <stop stop-color="#818cf8" />
-                      <stop offset="1" stop-color="#2dd4bf" />
+                      <stop stop-color="#8b5cf6" />
+                      <stop offset="1" stop-color="#22d3ee" />
                     </linearGradient>
                   </defs>
                 </svg>
               </div>
-              <small>TensorFlow &middot; 17 Health Inputs</small>
+              <small>TENSORFLOW &middot; 17 FEATURES &middot; LIVE</small>
             </div>
           </div>
 
-          <!-- Central Glowing Avatar / Monogram Frame -->
-          <div class="hero-core" id="hero-core">
-            <div class="core-ring ring-outer" aria-hidden="true"></div>
-            <div class="core-ring ring-inner" aria-hidden="true"></div>
-            <div class="core-frame">
-              <span class="core-monogram">GSR</span>
-              <span class="core-sub">HYDERABAD &middot; IN</span>
-            </div>
+          <!-- FULL-BODY ANIME STANDING PORTRAIT -->
+          <div class="hero-character" id="hero-character">
+            <div class="character-aura" aria-hidden="true"></div>
+            <img
+              src="assets/guna-fullbody.jpg"
+              alt="Guna Shekhar Rangineedi — full-body anime portrait"
+              class="fullbody-img"
+              width="576"
+              height="1024"
+            />
+            <div class="character-floor-glow" aria-hidden="true"></div>
           </div>
 
-          <!-- Floating Stack Pills -->
-          <span class="float-chip chip-1">Java 17</span>
-          <span class="float-chip chip-2">PostgreSQL</span>
-          <span class="float-chip chip-3">React</span>
-          <span class="float-chip chip-4">TensorFlow</span>
+          <span class="float-chip chip-1">[ JAVA 17 ]</span>
+          <span class="float-chip chip-2">[ POSTGRESQL ]</span>
         </div>
 
         <div class="hero-footer-bar">
           <div class="hero-cta-group">
-            <a href="#projects" class="btn btn-glow">Explore Projects ↗</a>
-            <a href="#contact" class="btn btn-glass">Get in Touch</a>
+            <a href="#projects" class="btn btn-glow">VIEW QUEST LOG ↗</a>
+            <a href="#contact" class="btn btn-glass">[ MESSAGE PLAYER ]</a>
           </div>
           <div class="scroll-hint">
-            <span>Scroll to explore</span>
+            <span>SCROLL</span>
             <i class="scroll-line"></i>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== ABOUT / MANIFESTO (Mixed Serif-Italic Headline + Glowing Card + Counters) ===== -->
+    <!-- ===== ABOUT / PLAYER STATUS ===== -->
     <section class="section" id="about">
       <div class="container manifesto-grid">
         <div class="manifesto-left reveal">
-          <span class="eyebrow">01 / PROFILE</span>
+          <span class="eyebrow">[ 01 // PLAYER STATUS ]</span>
           <h2 class="editorial-title">
-            Building at the<br />
-            <em class="serif-accent">intersection of</em><br />
-            code &amp; intelligence.
+            ENGINEERING<br />
+            <span class="sl-gradient">CODE &amp; SHADOW</span><br />
+            INTELLIGENCE.
           </h2>
           <p class="manifesto-copy">
-            I'm <strong>Guna Shekhar Rangineedi</strong>, a B.Tech Information Technology student at
+            I'm <strong>Guna Shekhar Rangineedi</strong> — a B.Tech Information Technology undergraduate at
             <strong>Anurag University, Hyderabad (2027)</strong> and former Full Stack Development Intern at
-            <strong>DecodeLabs</strong>. I design resilient Java &amp; Spring Boot APIs, relational databases,
-            and deep-learning web apps that actually run live in production.
+            <strong>DecodeLabs</strong>. I architect JWT-secured Java &amp; Spring Boot REST APIs, relational
+            databases, and deep-learning web applications deployed live in production.
           </p>
 
           <div class="counter-row">
-            <div class="counter-item">
-              <span class="counter-val" data-count="5">5</span>
-              <span class="counter-label">Live Apps</span>
+            <div class="counter-item sys-frame-sm">
+              <span class="counter-val">05</span>
+              <span class="counter-label">LIVE APPS</span>
             </div>
-            <div class="counter-item">
-              <span class="counter-val" data-count="1">1</span>
-              <span class="counter-label">Internship</span>
+            <div class="counter-item sys-frame-sm">
+              <span class="counter-val">01</span>
+              <span class="counter-label">INTERNSHIP</span>
             </div>
-            <div class="counter-item">
-              <span class="counter-val" data-count="6">6</span>
-              <span class="counter-label">Certifications</span>
+            <div class="counter-item sys-frame-sm">
+              <span class="counter-val">06</span>
+              <span class="counter-label">CERTS</span>
             </div>
-            <div class="counter-item">
-              <span class="counter-val" data-count="2027">2027</span>
-              <span class="counter-label">B.Tech Grad</span>
+            <div class="counter-item sys-frame-sm">
+              <span class="counter-val">2027</span>
+              <span class="counter-label">GRAD YEAR</span>
             </div>
           </div>
 
           <div class="inline-socials">
-            <a href="https://github.com/gunanaidu1430-web" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/gunanaidu1430-web" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+            <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
             <a href="mailto:gunarangineedi@gmail.com">gunarangineedi@gmail.com</a>
           </div>
         </div>
 
         <div class="manifesto-right reveal">
-          <div class="glow-portrait-card">
+          <div class="glow-portrait-card sys-frame">
+            <div class="sys-card-bar">
+              <span>[ STATUS WINDOW ]</span>
+              <span class="rank-badge">RANK: S-DEV</span>
+            </div>
             <div class="portrait-art">
-              <div class="portrait-grid" aria-hidden="true"></div>
-              <div class="portrait-emblem">
-                <span class="emblem-code">&lt;GR /&gt;</span>
-                <p>Java &middot; Spring Boot &middot; AI</p>
-              </div>
+              <img
+                src="assets/guna-avatar.jpg"
+                alt="Guna Shekhar Rangineedi anime avatar"
+                class="card-avatar-img"
+              />
+              <div class="portrait-vignette" aria-hidden="true"></div>
             </div>
             <div class="portrait-meta">
               <div>
-                <span class="meta-k">ROLE</span>
+                <span class="meta-k">JOB CLASS</span>
                 <span class="meta-v">Java Backend &amp; Full-Stack</span>
               </div>
               <div>
-                <span class="meta-k">BASED IN</span>
+                <span class="meta-k">LOCATION</span>
                 <span class="meta-v">Hyderabad, India</span>
               </div>
               <div>
@@ -232,8 +240,8 @@
                 <span class="meta-v">Telugu &middot; English &middot; Hindi</span>
               </div>
               <div>
-                <span class="meta-k">STATUS</span>
-                <span class="meta-v status-live">Open to 2027 Roles</span>
+                <span class="meta-k">AVAILABILITY</span>
+                <span class="meta-v status-live">Open &middot; Class of 2027</span>
               </div>
             </div>
           </div>
@@ -245,11 +253,11 @@
     <section class="section carousel-section" id="projects">
       <div class="container">
         <div class="section-center reveal">
-          <span class="eyebrow">02 / SELECTED WORK</span>
+          <span class="eyebrow">[ 02 // QUEST LOG ]</span>
           <h2 class="editorial-title center">
-            Things I've <em class="serif-accent">built.</em>
+            THINGS I'VE <span class="sl-gradient">BUILT.</span>
           </h2>
-          <p class="section-sub">Click any card or use arrows to browse — every live app is deployed on free cloud hosting.</p>
+          <p class="section-sub">Click any card or use arrows to browse — every deployed build runs live on free cloud hosting.</p>
         </div>
 
         <div class="carousel-wrapper reveal" aria-roledescription="carousel" aria-label="Featured projects">
@@ -260,8 +268,8 @@
             <article class="deck-card theme-indigo" data-index="0">
               <div class="deck-glow" aria-hidden="true"></div>
               <div class="deck-top">
-                <span class="deck-num">01 / 05</span>
-                <span class="deck-live"><i class="pulse-dot"></i>Live</span>
+                <span class="deck-num">QUEST 01 / 05</span>
+                <span class="deck-live"><i class="pulse-dot"></i>LIVE</span>
               </div>
               <h3>LOKA E-Commerce</h3>
               <p class="deck-desc">
@@ -282,8 +290,8 @@
             <article class="deck-card theme-teal" data-index="1">
               <div class="deck-glow" aria-hidden="true"></div>
               <div class="deck-top">
-                <span class="deck-num">02 / 05</span>
-                <span class="deck-live"><i class="pulse-dot"></i>Live</span>
+                <span class="deck-num">QUEST 02 / 05</span>
+                <span class="deck-live"><i class="pulse-dot"></i>LIVE</span>
               </div>
               <h3>LifeSpan AI</h3>
               <p class="deck-desc">
@@ -303,8 +311,8 @@
             <article class="deck-card theme-amber" data-index="2">
               <div class="deck-glow" aria-hidden="true"></div>
               <div class="deck-top">
-                <span class="deck-num">03 / 05</span>
-                <span class="deck-live"><i class="pulse-dot"></i>Live</span>
+                <span class="deck-num">QUEST 03 / 05</span>
+                <span class="deck-live"><i class="pulse-dot"></i>LIVE</span>
               </div>
               <h3>Studio Amara</h3>
               <p class="deck-desc">
@@ -324,8 +332,8 @@
             <article class="deck-card theme-pink" data-index="3">
               <div class="deck-glow" aria-hidden="true"></div>
               <div class="deck-top">
-                <span class="deck-num">04 / 05</span>
-                <span class="deck-live"><i class="pulse-dot"></i>Live</span>
+                <span class="deck-num">QUEST 04 / 05</span>
+                <span class="deck-live"><i class="pulse-dot"></i>LIVE</span>
               </div>
               <h3>Nani's Wisdom API</h3>
               <p class="deck-desc">
@@ -345,8 +353,8 @@
             <article class="deck-card theme-blue" data-index="4">
               <div class="deck-glow" aria-hidden="true"></div>
               <div class="deck-top">
-                <span class="deck-num">05 / 05</span>
-                <span class="deck-badge">Academic &middot; 2025&ndash;26</span>
+                <span class="deck-num">QUEST 05 / 05</span>
+                <span class="deck-badge">ACADEMIC &middot; 2025&ndash;26</span>
               </div>
               <h3>Train Tracking System</h3>
               <p class="deck-desc">
@@ -378,8 +386,8 @@
       <div class="container">
         <div class="toolkit-head reveal">
           <div>
-            <span class="eyebrow">03 / CAPABILITIES</span>
-            <h2 class="editorial-title">My <em class="serif-accent">Toolkit.</em></h2>
+            <span class="eyebrow">[ 03 // SKILL TREE ]</span>
+            <h2 class="editorial-title">MY <span class="sl-gradient">TOOLKIT.</span></h2>
           </div>
 
           <div class="toolkit-tabs" role="tablist" aria-label="Toolkit categories">
@@ -390,34 +398,34 @@
           </div>
         </div>
 
-        <div class="toolkit-stage reveal">
+        <div class="toolkit-stage sys-frame reveal">
           <canvas id="particle-word" aria-label="Animated toolkit word"></canvas>
           <div class="toolkit-details" id="toolkit-details"></div>
         </div>
       </div>
     </section>
 
-    <!-- ===== EXPERIENCE, EDUCATION (WITH VERIFIED SCORES) & CERTIFICATIONS ===== -->
+    <!-- ===== EXPERIENCE, EDUCATION & CERTIFICATIONS ===== -->
     <section class="section" id="journey">
       <div class="container">
         <div class="section-center reveal">
-          <span class="eyebrow">04 / EXPERIENCE &amp; EDUCATION</span>
+          <span class="eyebrow">[ 04 // PLAYER RECORDS ]</span>
           <h2 class="editorial-title center">
-            My <em class="serif-accent">journey.</em>
+            MY <span class="sl-gradient">JOURNEY.</span>
           </h2>
         </div>
 
         <div class="journey-grid">
           <!-- Experience Column -->
           <div class="journey-col reveal">
-            <h3 class="col-heading">Experience</h3>
-            <article class="glass-card featured-glass">
+            <h3 class="col-heading">// INTERNSHIP LOG</h3>
+            <article class="glass-card sys-frame featured-glass">
               <div class="gc-top">
                 <div>
                   <h4>Full Stack Development Intern</h4>
                   <p class="gc-sub">DecodeLabs &middot; Hyderabad, India</p>
                 </div>
-                <span class="pill-date">Aug &ndash; Sep 2026</span>
+                <span class="pill-date">AUG &ndash; SEP 2026</span>
               </div>
               <ul class="clean-list">
                 <li>Built backend REST APIs in <strong>Java &amp; Spring Boot</strong> with MySQL/PostgreSQL for product, cart, and order management.</li>
@@ -426,7 +434,7 @@
               </ul>
             </article>
 
-            <h3 class="col-heading mt-lg">Certifications &amp; Hackathons</h3>
+            <h3 class="col-heading mt-lg">// CERTIFICATIONS &amp; ACHIEVEMENTS</h3>
             <div class="mini-cert-stack">
               <div class="mini-cert">
                 <span class="cert-code">FSP/2026/6/10297570</span>
@@ -445,7 +453,7 @@
               </div>
               <div class="mini-cert accent-cert">
                 <span class="cert-code">HACKATHON</span>
-                <strong>BizHack Hackathon — Salesforce</strong>
+                <strong>BizHack Hackathon &mdash; Salesforce</strong>
                 <small>Anurag University (Participation Certificate)</small>
               </div>
               <div class="mini-cert">
@@ -458,12 +466,12 @@
 
           <!-- Education Column -->
           <div class="journey-col reveal">
-            <h3 class="col-heading">Education</h3>
+            <h3 class="col-heading">// ACADEMIC STATS</h3>
             <div class="edu-timeline">
-              <article class="glass-card edu-card">
+              <article class="glass-card sys-frame edu-card">
                 <div class="gc-top">
                   <div>
-                    <h4>B.Tech — Information Technology</h4>
+                    <h4>B.Tech &mdash; Information Technology</h4>
                     <p class="gc-sub">Anurag University, Hyderabad, Telangana</p>
                   </div>
                   <span class="pill-date">2023 &ndash; 2027</span>
@@ -473,11 +481,11 @@
                   Computer Networks, Operating Systems, Web Technologies.
                 </p>
                 <div class="edu-score-row">
-                  <span class="score-chip">Ongoing &middot; IT Club Member</span>
+                  <span class="score-chip">ONGOING &middot; IT CLUB MEMBER</span>
                 </div>
               </article>
 
-              <article class="glass-card edu-card">
+              <article class="glass-card sys-frame edu-card">
                 <div class="gc-top">
                   <div>
                     <h4>Intermediate (Class XII &mdash; MPC)</h4>
@@ -491,12 +499,12 @@
                 <div class="edu-score-row">
                   <span class="score-chip highlight">701 / 1000</span>
                   <span class="score-chip">70.1%</span>
-                  <span class="score-chip">Grade B</span>
+                  <span class="score-chip">GRADE B</span>
                 </div>
                 <div class="score-bar"><span style="width: 70.1%"></span></div>
               </article>
 
-              <article class="glass-card edu-card">
+              <article class="glass-card sys-frame edu-card">
                 <div class="gc-top">
                   <div>
                     <h4>Secondary School Certificate (Class X)</h4>
@@ -510,7 +518,7 @@
                 <div class="edu-score-row">
                   <span class="score-chip highlight">463 / 600</span>
                   <span class="score-chip">77.2%</span>
-                  <span class="score-chip">First Division</span>
+                  <span class="score-chip">FIRST DIVISION</span>
                 </div>
                 <div class="score-bar"><span style="width: 77.2%"></span></div>
               </article>
@@ -520,13 +528,13 @@
       </div>
     </section>
 
-    <!-- ===== ORBITAL NETWORK HUB ===== -->
+    <!-- ===== ORBITAL PORTAL NETWORK ===== -->
     <section class="section network-section" id="network">
       <div class="container">
         <div class="section-center reveal">
-          <span class="eyebrow">05 / ECOSYSTEM</span>
+          <span class="eyebrow">[ 05 // PORTALS ]</span>
           <h2 class="editorial-title center">
-            Around the <em class="serif-accent">web.</em>
+            AROUND THE <span class="sl-gradient">WEB.</span>
           </h2>
         </div>
 
@@ -541,8 +549,7 @@
 
           <div class="center-node">
             <div class="center-node-inner">
-              <span>GSR</span>
-              <small>Open to 2027</small>
+              <img src="assets/guna-avatar.jpg" alt="Guna Shekhar Rangineedi" class="orb-avatar-img" />
             </div>
           </div>
 
@@ -573,23 +580,23 @@
     <!-- ===== LET'S CONNECT ===== -->
     <section class="section contact-section" id="contact">
       <div class="container">
-        <div class="connect-grid reveal">
+        <div class="connect-grid sys-frame reveal">
           <div class="connect-left">
-            <span class="eyebrow">06 / CONTACT</span>
+            <span class="eyebrow">[ 06 // SYSTEM MESSAGE ]</span>
             <h2 class="editorial-title xl">
-              <em class="serif-accent">Let's</em><br />
-              connect.
+              LET'S<br />
+              <span class="sl-gradient">CONNECT.</span>
             </h2>
             <p class="connect-copy">
               Seeking <strong>Java Developer</strong>, <strong>Spring Boot Backend</strong>,
               or <strong>Entry-Level Software Engineer</strong> roles (graduating 2027).
-              Always happy to talk backend architecture, AI projects, or internships.
+              Always open to discussing backend systems, AI builds, or internships.
             </p>
             <div class="social-pills">
-              <a href="mailto:gunarangineedi@gmail.com">Email</a>
-              <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a href="https://github.com/gunanaidu1430-web" target="_blank" rel="noopener noreferrer">GitHub</a>
-              <a href="tel:+918074797938">Call</a>
+              <a href="mailto:gunarangineedi@gmail.com">EMAIL</a>
+              <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+              <a href="https://github.com/gunanaidu1430-web" target="_blank" rel="noopener noreferrer">GITHUB</a>
+              <a href="tel:+918074797938">CALL</a>
             </div>
           </div>
 
@@ -604,8 +611,8 @@
                 <textarea id="sender-msg" rows="4" placeholder="Hi Guna, let's chat about a Java Developer opportunity..." required></textarea>
               </div>
               <div class="form-actions">
-                <button type="submit" class="btn btn-glow full">Send via Email ↗</button>
-                <button type="button" class="btn btn-glass" id="copy-email" data-email="gunarangineedi@gmail.com">Copy Email</button>
+                <button type="submit" class="btn btn-glow full">SEND MESSAGE ↗</button>
+                <button type="button" class="btn btn-glass" id="copy-email" data-email="gunarangineedi@gmail.com">COPY EMAIL</button>
               </div>
             </form>
             <div class="direct-info">
@@ -621,7 +628,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p>&copy; <span id="year">2026</span> Guna Shekhar Rangineedi</p>
-      <p>Crafted with HTML, CSS, Canvas &amp; JS &middot; Hosted on GitHub Pages</p>
+      <p>SYSTEM PORTFOLIO &middot; HOSTED ON GITHUB PAGES</p>
     </div>
   </footer>
 

@@ -57,15 +57,15 @@ document.addEventListener('DOMContentLoaded', () => {
     );
   }
 
-  // ---- 3. Subtle Mouse Parallax on Hero Core ----
-  const heroCore = document.getElementById('hero-core');
-  if (heroCore && window.matchMedia('(pointer: fine)').matches) {
+  // ---- 3. Subtle Mouse Parallax on Full-Body Hero Character ----
+  const heroChar = document.getElementById('hero-character');
+  if (heroChar && window.matchMedia('(pointer: fine)').matches) {
     window.addEventListener(
       'mousemove',
       (e) => {
-        const x = (e.clientX / window.innerWidth - 0.5) * 20;
-        const y = (e.clientY / window.innerHeight - 0.5) * 16;
-        heroCore.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+        const x = (e.clientX / window.innerWidth - 0.5) * 16;
+        const y = (e.clientY / window.innerHeight - 0.5) * 10;
+        heroChar.style.transform = `translate3d(${x}px, ${y}px, 0)`;
       },
       { passive: true }
     );
@@ -237,22 +237,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const toolkitData = {
     java: {
       word: 'JAVA',
-      color: '#a5b4fc',
+      color: '#22d3ee',
       items: ['Core Java', 'Spring Boot 3.2', 'REST APIs', 'JWT Auth', 'JDBC', 'OOP', 'Maven', 'Postman', 'Eclipse'],
     },
     ai: {
       word: 'AI/ML',
-      color: '#5eead4',
+      color: '#a855f7',
       items: ['Python', 'TensorFlow / Keras', 'Deep Neural Networks', 'scikit-learn', 'Pandas', 'NumPy', 'Flask'],
     },
     web: {
       word: 'WEB',
-      color: '#7dd3fc',
+      color: '#38bdf8',
       items: ['React 18', 'JavaScript', 'Node.js / Express', 'HTML5', 'CSS3', 'Chart.js', 'Responsive Design'],
     },
     cloud: {
       word: 'CLOUD',
-      color: '#f0abfc',
+      color: '#818cf8',
       items: ['PostgreSQL', 'MySQL', 'SQLite', 'Docker', 'Render', 'GitHub Pages', 'Git & GitHub', 'Azure / AWS Basics'],
     },
   };
@@ -292,7 +292,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       offCtx.clearRect(0, 0, cw, ch);
       const fontSize = Math.min(ch * 0.78, cw / (word.length * 0.72));
-      offCtx.font = `900 ${fontSize}px Inter, sans-serif`;
+      offCtx.font = `900 ${fontSize}px Orbitron, Chakra Petch, sans-serif`;
       offCtx.textAlign = 'center';
       offCtx.textBaseline = 'middle';
       offCtx.fillStyle = '#ffffff';
