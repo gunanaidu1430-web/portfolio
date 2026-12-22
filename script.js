@@ -237,7 +237,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const toolkitData = {
     java: {
       word: 'JAVA',
-      color: '#22d3ee',
+      color: '#d8b4fe',
       items: ['Core Java', 'Spring Boot 3.2', 'REST APIs', 'JWT Auth', 'JDBC', 'OOP', 'Maven', 'Postman', 'Eclipse'],
     },
     ai: {
@@ -292,7 +292,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       offCtx.clearRect(0, 0, cw, ch);
       const fontSize = Math.min(ch * 0.78, cw / (word.length * 0.72));
-      offCtx.font = `900 ${fontSize}px Orbitron, Chakra Petch, sans-serif`;
+      offCtx.font = `900 ${fontSize}px Cinzel Decorative, Cinzel, Georgia, serif`;
       offCtx.textAlign = 'center';
       offCtx.textBaseline = 'middle';
       offCtx.fillStyle = '#ffffff';
