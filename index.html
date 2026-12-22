@@ -3,636 +3,615 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Guna Shekhar Rangineedi — Java Developer &amp; Full-Stack Engineer</title>
+  <title>Guna Shekhar Rangineedi — Java Developer &amp; AI/ML Builder</title>
   <meta
     name="description"
-    content="Portfolio of Guna Shekhar Rangineedi — B.Tech IT (2027) at Anurag University. Java, Spring Boot, REST APIs, React, PostgreSQL, and Deep Learning."
+    content="Interactive developer portfolio of Guna Shekhar Rangineedi — Java, Spring Boot, REST APIs, React, PostgreSQL, and Deep Learning."
   />
-  <meta property="og:title" content="Guna Shekhar Rangineedi — Portfolio" />
+  <meta property="og:title" content="Guna Shekhar Rangineedi — Developer Portfolio" />
   <meta
     property="og:description"
-    content="Java Developer | Spring Boot &amp; REST API Backend · Live projects including LOKA E-Commerce, LifeSpan AI, Studio Amara, and Nani's Wisdom API."
+    content="Building at the intersection of backend engineering and intelligence. Live projects: LOKA, LifeSpan AI, Studio Amara & Nani's Wisdom API."
   />
   <meta property="og:type" content="website" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1117'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='sans-serif' font-size='28' font-weight='800' fill='%232dd4bf'%3EGR%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050816'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='sans-serif' font-size='26' font-weight='800' fill='%23818cf8'%3EGR%3C/text%3E%3C/svg%3E"
   />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow" aria-hidden="true"></div>
+  <!-- ===== Cinematic Preloader (00 -> 100) ===== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-num" id="preloader-num">00</div>
+      <div class="preloader-bar"><span id="preloader-fill"></span></div>
+      <p class="preloader-caption">INITIALIZING PORTFOLIO</p>
+    </div>
+  </div>
 
-  <!-- ===== Navigation ===== -->
+  <!-- ===== Animated Starfield Canvas ===== -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+  <div class="ambient-orb orb-3" aria-hidden="true"></div>
+
+  <!-- ===== Top Glass Navigation ===== -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Guna Shekhar Rangineedi home">
-        <span class="brand-mark">GR</span>
-        <span class="brand-text">Guna Rangineedi</span>
+      <a href="#top" class="brand" aria-label="Guna Shekhar Rangineedi">
+        <span class="brand-dot"></span>
+        <span>GUNA<span class="brand-dim">.DEV</span></span>
       </a>
 
-      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
         <a href="#about">About</a>
-        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#journey">Journey</a>
+        <a href="#network">Network</a>
+        <a href="#contact" class="nav-pill">Let's Connect</a>
       </nav>
 
       <button
         class="menu-toggle"
         id="menu-toggle"
         type="button"
-        aria-label="Toggle navigation menu"
+        aria-label="Toggle menu"
         aria-expanded="false"
         aria-controls="nav-links"
       >
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
   <main id="top">
-    <!-- ===== Hero ===== -->
+    <!-- ===== HERO (Oversized Layered Typography + HUD Cards + Central Glowing Core) ===== -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="availability-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            Open to Java Developer &amp; Entry-Level SDE Roles &middot; Class of 2027
-          </p>
+      <div class="hero-stage">
+        <p class="hero-kicker reveal">
+          <span class="pulse-dot"></span>
+          JAVA DEVELOPER &middot; SPRING BOOT &middot; AI / ML &middot; CLASS OF 2027
+        </p>
 
-          <h1>
-            Guna Shekhar<br />
-            <span class="accent-gradient">Rangineedi</span>
+        <div class="hero-display-wrap">
+          <h1 class="hero-mega" aria-label="Guna Shekhar Rangineedi">
+            <span class="mega-line">GUNA SHEKHAR</span>
+            <span class="mega-line outline-text">RANGINEEDI</span>
           </h1>
 
-          <p class="hero-role">Java Developer &middot; Spring Boot &amp; REST API Backend</p>
+          <!-- Floating Glassmorphic HUD Widgets -->
+          <div class="hud-card hud-left float-slow">
+            <div class="hud-header">
+              <span class="hud-dot violet"></span>
+              <span>backend_api.java</span>
+            </div>
+            <div class="hud-body">
+              <div class="hud-metric">
+                <span>Spring Boot</span>
+                <strong>3.2</strong>
+              </div>
+              <div class="hud-bars">
+                <i style="height: 45%"></i>
+                <i style="height: 75%"></i>
+                <i style="height: 60%"></i>
+                <i style="height: 92%"></i>
+                <i style="height: 80%"></i>
+              </div>
+              <small>JWT Secured &middot; Live on Render</small>
+            </div>
+          </div>
 
-          <p class="hero-summary">
-            B.Tech Information Technology student at Anurag University (2027) building
-            reliable backend services with <strong>Core Java, Spring Boot, JWT &amp; SQL</strong>,
-            paired with React frontends and practical deep learning web applications.
+          <div class="hud-card hud-right float-slower">
+            <div class="hud-header">
+              <span class="hud-dot cyan"></span>
+              <span>lifespan_model.keras</span>
+            </div>
+            <div class="hud-body">
+              <div class="hud-metric">
+                <span>Neural Net</span>
+                <strong>MLP</strong>
+              </div>
+              <div class="hud-line-graph" aria-hidden="true">
+                <svg viewBox="0 0 120 34" fill="none">
+                  <path d="M2 28 C20 26, 28 10, 48 16 C68 22, 82 6, 118 4" stroke="url(#hg)" stroke-width="2.5" stroke-linecap="round" />
+                  <defs>
+                    <linearGradient id="hg" x1="0" y1="0" x2="120" y2="0">
+                      <stop stop-color="#818cf8" />
+                      <stop offset="1" stop-color="#2dd4bf" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <small>TensorFlow &middot; 17 Health Inputs</small>
+            </div>
+          </div>
+
+          <!-- Central Glowing Avatar / Monogram Frame -->
+          <div class="hero-core" id="hero-core">
+            <div class="core-ring ring-outer" aria-hidden="true"></div>
+            <div class="core-ring ring-inner" aria-hidden="true"></div>
+            <div class="core-frame">
+              <span class="core-monogram">GSR</span>
+              <span class="core-sub">HYDERABAD &middot; IN</span>
+            </div>
+          </div>
+
+          <!-- Floating Stack Pills -->
+          <span class="float-chip chip-1">Java 17</span>
+          <span class="float-chip chip-2">PostgreSQL</span>
+          <span class="float-chip chip-3">React</span>
+          <span class="float-chip chip-4">TensorFlow</span>
+        </div>
+
+        <div class="hero-footer-bar">
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-glow">Explore Projects ↗</a>
+            <a href="#contact" class="btn btn-glass">Get in Touch</a>
+          </div>
+          <div class="scroll-hint">
+            <span>Scroll to explore</span>
+            <i class="scroll-line"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT / MANIFESTO (Mixed Serif-Italic Headline + Glowing Card + Counters) ===== -->
+    <section class="section" id="about">
+      <div class="container manifesto-grid">
+        <div class="manifesto-left reveal">
+          <span class="eyebrow">01 / PROFILE</span>
+          <h2 class="editorial-title">
+            Building at the<br />
+            <em class="serif-accent">intersection of</em><br />
+            code &amp; intelligence.
+          </h2>
+          <p class="manifesto-copy">
+            I'm <strong>Guna Shekhar Rangineedi</strong>, a B.Tech Information Technology student at
+            <strong>Anurag University, Hyderabad (2027)</strong> and former Full Stack Development Intern at
+            <strong>DecodeLabs</strong>. I design resilient Java &amp; Spring Boot APIs, relational databases,
+            and deep-learning web apps that actually run live in production.
           </p>
 
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">
-              View Live Projects
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M13 6l6 6-6 6" />
-              </svg>
-            </a>
-            <a href="mailto:gunarangineedi@gmail.com" class="btn btn-secondary">
-              Get in Touch
-            </a>
-            <a
-              href="https://github.com/gunanaidu1430-web"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-ghost"
-            >
-              GitHub ↗
-            </a>
+          <div class="counter-row">
+            <div class="counter-item">
+              <span class="counter-val" data-count="5">5</span>
+              <span class="counter-label">Live Apps</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-val" data-count="1">1</span>
+              <span class="counter-label">Internship</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-val" data-count="6">6</span>
+              <span class="counter-label">Certifications</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-val" data-count="2027">2027</span>
+              <span class="counter-label">B.Tech Grad</span>
+            </div>
           </div>
 
-          <div class="hero-meta">
-            <span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                <circle cx="12" cy="10" r="3" />
-              </svg>
-              Hyderabad, Telangana, India
-            </span>
-            <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer">
-              LinkedIn ↗
-            </a>
-            <a href="tel:+918074797938">+91 8074797938</a>
+          <div class="inline-socials">
+            <a href="https://github.com/gunanaidu1430-web" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="mailto:gunarangineedi@gmail.com">gunarangineedi@gmail.com</a>
           </div>
         </div>
 
-        <aside class="hero-card reveal" aria-label="Developer snapshot">
-          <div class="hero-card-top">
-            <div class="avatar-monogram" aria-hidden="true">GSR</div>
-            <div>
-              <div class="card-label">Profile Snapshot</div>
-              <div class="card-title">Backend &amp; Full-Stack</div>
-            </div>
-          </div>
-
-          <div class="stat-grid">
-            <div class="stat-box">
-              <span class="stat-num">5</span>
-              <span class="stat-desc">Live Deployments</span>
-            </div>
-            <div class="stat-box">
-              <span class="stat-num">1</span>
-              <span class="stat-desc">SWE Internship</span>
-            </div>
-            <div class="stat-box">
-              <span class="stat-num">6</span>
-              <span class="stat-desc">Certifications</span>
-            </div>
-            <div class="stat-box">
-              <span class="stat-num">2027</span>
-              <span class="stat-desc">B.Tech IT Grad</span>
-            </div>
-          </div>
-
-          <div class="terminal-preview">
-            <div class="terminal-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
-              <small>stack.json</small>
-            </div>
-            <pre><code><span class="tk-key">"focus"</span>:    <span class="tk-str">"Java / Spring Boot"</span>,
-<span class="tk-key">"database"</span>: <span class="tk-str">"PostgreSQL / MySQL"</span>,
-<span class="tk-key">"frontend"</span>: <span class="tk-str">"React, HTML, CSS, JS"</span>,
-<span class="tk-key">"ai_ml"</span>:    <span class="tk-str">"TensorFlow, Flask, DNN"</span>,
-<span class="tk-key">"deploy"</span>:   <span class="tk-str">"Render, GitHub Pages"</span></code></pre>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ===== About ===== -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">01 / About</span>
-          <h2>Engineering practical software from database to UI</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-text reveal">
-            <p>
-              I'm an Information Technology undergraduate at <strong>Anurag University, Hyderabad</strong>
-              with hands-on experience designing, securing, and deploying full-stack applications.
-              During my internship at <strong>DecodeLabs</strong>, I built REST APIs in Java &amp; Spring Boot,
-              added JWT-based authentication, connected relational databases, tested endpoints with Postman,
-              and deployed live on Render.
-            </p>
-            <p>
-              Beyond backend engineering, I enjoy turning machine learning models into usable web apps —
-              such as <strong>LifeSpan AI</strong>, which wraps a TensorFlow deep neural network inside a
-              Flask API with interactive dashboards and prediction history.
-            </p>
-          </div>
-
-          <div class="about-cards reveal">
-            <div class="mini-card">
-              <div class="mini-title">Languages Spoken</div>
-              <p>Telugu (Native) &middot; English (Professional) &middot; Hindi (Basic)</p>
-            </div>
-            <div class="mini-card">
-              <div class="mini-title">Core Focus</div>
-              <p>REST API Design, OOP, Relational Schemas, JWT Auth &amp; Cloud Deployment</p>
-            </div>
-            <div class="mini-card">
-              <div class="mini-title">Campus Activity</div>
-              <p>Active member of the University IT Club — peer coding sessions &amp; DBMS/OOP study groups</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Experience ===== -->
-    <section class="section section-alt" id="experience">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">02 / Experience</span>
-          <h2>Internship Experience</h2>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content card">
-              <div class="timeline-head">
-                <div>
-                  <h3>Full Stack Development Intern</h3>
-                  <p class="timeline-org">DecodeLabs &middot; Hyderabad, India</p>
-                </div>
-                <span class="date-badge">Aug 2026 &ndash; Sep 2026</span>
-              </div>
-
-              <ul class="detail-list">
-                <li>Developed backend REST APIs using <strong>Java and Spring Boot</strong> with <strong>MySQL / PostgreSQL</strong> for product, cart, and order management.</li>
-                <li>Implemented <strong>JWT authentication</strong> and an admin dashboard; integrated the <strong>React</strong> frontend with backend services.</li>
-                <li>Tested APIs thoroughly with <strong>Postman</strong>, managed version control with <strong>Git / GitHub</strong>, and deployed the full application on <strong>Render</strong>.</li>
-              </ul>
-
-              <div class="tag-row">
-                <span>Java</span>
-                <span>Spring Boot</span>
-                <span>REST APIs</span>
-                <span>JWT</span>
-                <span>PostgreSQL</span>
-                <span>React</span>
-                <span>Postman</span>
-                <span>Render</span>
+        <div class="manifesto-right reveal">
+          <div class="glow-portrait-card">
+            <div class="portrait-art">
+              <div class="portrait-grid" aria-hidden="true"></div>
+              <div class="portrait-emblem">
+                <span class="emblem-code">&lt;GR /&gt;</span>
+                <p>Java &middot; Spring Boot &middot; AI</p>
               </div>
             </div>
-          </article>
+            <div class="portrait-meta">
+              <div>
+                <span class="meta-k">ROLE</span>
+                <span class="meta-v">Java Backend &amp; Full-Stack</span>
+              </div>
+              <div>
+                <span class="meta-k">BASED IN</span>
+                <span class="meta-v">Hyderabad, India</span>
+              </div>
+              <div>
+                <span class="meta-k">LANGUAGES</span>
+                <span class="meta-v">Telugu &middot; English &middot; Hindi</span>
+              </div>
+              <div>
+                <span class="meta-k">STATUS</span>
+                <span class="meta-v status-live">Open to 2027 Roles</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== Projects ===== -->
-    <section class="section" id="projects">
+    <!-- ===== PROJECTS — INTERACTIVE 3D COVERFLOW CAROUSEL ===== -->
+    <section class="section carousel-section" id="projects">
       <div class="container">
-        <div class="section-head head-row reveal">
-          <div>
-            <span class="eyebrow">03 / Projects</span>
-            <h2>Selected &amp; Deployed Work</h2>
-          </div>
-
-          <div class="filter-bar" role="tablist" aria-label="Filter projects">
-            <button type="button" class="filter-btn active" data-filter="all">All (5)</button>
-            <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
-            <button type="button" class="filter-btn" data-filter="aiml">AI / ML</button>
-            <button type="button" class="filter-btn" data-filter="java">Java / Backend</button>
-            <button type="button" class="filter-btn" data-filter="web">Frontend / API</button>
-          </div>
+        <div class="section-center reveal">
+          <span class="eyebrow">02 / SELECTED WORK</span>
+          <h2 class="editorial-title center">
+            Things I've <em class="serif-accent">built.</em>
+          </h2>
+          <p class="section-sub">Click any card or use arrows to browse — every live app is deployed on free cloud hosting.</p>
         </div>
 
-        <div class="projects-grid">
-          <!-- LOKA -->
-          <article class="project-card featured reveal" data-category="fullstack java">
-            <div class="project-top">
-              <span class="project-type">Full-Stack E-Commerce</span>
-              <span class="live-badge"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
-            </div>
-            <h3>LOKA &mdash; E-Commerce Platform</h3>
-            <p>
-              Full-stack shopping platform featuring product management, cart, order workflows,
-              and an admin dashboard backed by JWT-secured Spring Boot REST APIs and PostgreSQL.
-              Built with Dockerized backend deployment and a React SPA frontend on Render.
-            </p>
-            <ul class="project-points">
-              <li>Unified Spring Boot 3.2 service with PostgreSQL &amp; JPA</li>
-              <li>JWT authentication, role-ready endpoints &amp; Postman verification</li>
-              <li>React 18 frontend wired directly to live backend APIs</li>
-            </ul>
-            <div class="tag-row">
-              <span>Java 17</span>
-              <span>Spring Boot</span>
-              <span>PostgreSQL</span>
-              <span>JWT</span>
-              <span>React</span>
-              <span>Docker</span>
-              <span>Render</span>
-            </div>
-            <div class="project-links">
-              <a href="https://loka-frontend-b9yb.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live App ↗</a>
-              <a href="https://loka-backend-rnjq.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">Live API ↗</a>
-              <a href="https://github.com/gunanaidu1430-web/loka-frontend" target="_blank" rel="noopener noreferrer" class="link-inline">Frontend Repo</a>
-              <a href="https://github.com/gunanaidu1430-web/loka-backend" target="_blank" rel="noopener noreferrer" class="link-inline">Backend Repo</a>
-            </div>
-          </article>
+        <div class="carousel-wrapper reveal" aria-roledescription="carousel" aria-label="Featured projects">
+          <button class="carousel-arrow prev" id="carousel-prev" type="button" aria-label="Previous project">‹</button>
 
-          <!-- LifeSpan AI -->
-          <article class="project-card featured reveal" data-category="aiml fullstack">
-            <div class="project-top">
-              <span class="project-type">Deep Learning &middot; Healthcare AI</span>
-              <span class="live-badge"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
-            </div>
-            <h3>LifeSpan AI &mdash; Lifespan Prediction System</h3>
-            <p>
-              AI-powered healthcare web application that predicts human lifespan from 17 clinical
-              and lifestyle factors using a 4-layer TensorFlow/Keras dense neural network, with
-              health scoring, risk stratification, personalized recommendations, AI chat assistant,
-              and session history.
-            </p>
-            <ul class="project-points">
-              <li>StandardScaler preprocessing &amp; MLP regression model (128&ndash;64&ndash;32&ndash;16&ndash;1)</li>
-              <li>Flask REST API with dual MySQL / SQLite persistence</li>
-              <li>Deployed live using <code>tensorflow-cpu</code> and Gunicorn</li>
-            </ul>
-            <div class="tag-row">
-              <span>Python</span>
-              <span>TensorFlow</span>
-              <span>Keras</span>
-              <span>Flask</span>
-              <span>scikit-learn</span>
-              <span>SQLite / MySQL</span>
-              <span>Chart.js</span>
-            </div>
-            <div class="project-links">
-              <a href="https://lifespan-ai.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live App ↗</a>
-              <a href="https://github.com/gunanaidu1430-web/lifespan-ai" target="_blank" rel="noopener noreferrer" class="link-inline">GitHub Repo ↗</a>
-            </div>
-          </article>
+          <div class="carousel-stage" id="carousel-stage">
+            <!-- Card 0: LOKA -->
+            <article class="deck-card theme-indigo" data-index="0">
+              <div class="deck-glow" aria-hidden="true"></div>
+              <div class="deck-top">
+                <span class="deck-num">01 / 05</span>
+                <span class="deck-live"><i class="pulse-dot"></i>Live</span>
+              </div>
+              <h3>LOKA E-Commerce</h3>
+              <p class="deck-desc">
+                Full-stack shopping platform with product catalog, cart, order workflows, admin dashboard,
+                JWT-secured Spring Boot REST API, PostgreSQL &amp; Dockerized Render deployment.
+              </p>
+              <div class="deck-tags">
+                <span>Java 17</span><span>Spring Boot</span><span>PostgreSQL</span><span>JWT</span><span>React</span>
+              </div>
+              <div class="deck-actions">
+                <a href="https://loka-frontend-b9yb.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live App ↗</a>
+                <a href="https://loka-backend-rnjq.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-card ghost">API ↗</a>
+                <a href="https://github.com/gunanaidu1430-web/loka-backend" target="_blank" rel="noopener noreferrer" class="btn-card ghost">Repo</a>
+              </div>
+            </article>
 
-          <!-- Studio Amara -->
-          <article class="project-card reveal" data-category="web">
-            <div class="project-top">
-              <span class="project-type">Web Design &middot; Static Site</span>
-              <span class="live-badge"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
-            </div>
-            <h3>Studio Amara</h3>
-            <p>
-              Clean, responsive web presentation built with semantic HTML5, modern CSS3 styling,
-              and vanilla JavaScript interactivity. Deployed via GitHub Pages for fast global loading.
-            </p>
-            <div class="tag-row">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>GitHub Pages</span>
-            </div>
-            <div class="project-links">
-              <a href="https://gunanaidu1430-web.github.io/studio-amara/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Site ↗</a>
-              <a href="https://github.com/gunanaidu1430-web/studio-amara" target="_blank" rel="noopener noreferrer" class="link-inline">GitHub Repo ↗</a>
-            </div>
-          </article>
+            <!-- Card 1: LifeSpan AI -->
+            <article class="deck-card theme-teal" data-index="1">
+              <div class="deck-glow" aria-hidden="true"></div>
+              <div class="deck-top">
+                <span class="deck-num">02 / 05</span>
+                <span class="deck-live"><i class="pulse-dot"></i>Live</span>
+              </div>
+              <h3>LifeSpan AI</h3>
+              <p class="deck-desc">
+                Deep learning healthcare system estimating human lifespan from 17 health &amp; lifestyle inputs
+                using a 4-layer TensorFlow/Keras MLP, risk analysis, recommendations &amp; AI chat assistant.
+              </p>
+              <div class="deck-tags">
+                <span>Python</span><span>TensorFlow</span><span>Flask</span><span>scikit-learn</span><span>SQLite</span>
+              </div>
+              <div class="deck-actions">
+                <a href="https://lifespan-ai.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live App ↗</a>
+                <a href="https://github.com/gunanaidu1430-web/lifespan-ai" target="_blank" rel="noopener noreferrer" class="btn-card ghost">GitHub ↗</a>
+              </div>
+            </article>
 
-          <!-- Nani's Wisdom API -->
-          <article class="project-card reveal" data-category="web">
-            <div class="project-top">
-              <span class="project-type">REST API Service</span>
-              <span class="live-badge"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
-            </div>
-            <h3>Nani's Wisdom API</h3>
-            <p>
-              Lightweight Node.js and Express REST API serving structured wisdom data with
-              modular routing and middleware, hosted live on Render.
-            </p>
-            <div class="tag-row">
-              <span>Node.js</span>
-              <span>Express</span>
-              <span>REST API</span>
-              <span>JavaScript</span>
-            </div>
-            <div class="project-links">
-              <a href="https://nanis-wisdom-api.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live API ↗</a>
-              <a href="https://github.com/gunanaidu1430-web/nanis-wisdom-api" target="_blank" rel="noopener noreferrer" class="link-inline">GitHub Repo ↗</a>
-            </div>
-          </article>
+            <!-- Card 2: Studio Amara -->
+            <article class="deck-card theme-amber" data-index="2">
+              <div class="deck-glow" aria-hidden="true"></div>
+              <div class="deck-top">
+                <span class="deck-num">03 / 05</span>
+                <span class="deck-live"><i class="pulse-dot"></i>Live</span>
+              </div>
+              <h3>Studio Amara</h3>
+              <p class="deck-desc">
+                Responsive, polished web experience crafted with semantic HTML5, modern CSS3 styling,
+                and smooth vanilla JavaScript interactions — deployed globally on GitHub Pages.
+              </p>
+              <div class="deck-tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GitHub Pages</span>
+              </div>
+              <div class="deck-actions">
+                <a href="https://gunanaidu1430-web.github.io/studio-amara/" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live Site ↗</a>
+                <a href="https://github.com/gunanaidu1430-web/studio-amara" target="_blank" rel="noopener noreferrer" class="btn-card ghost">GitHub ↗</a>
+              </div>
+            </article>
 
-          <!-- Train Tracking System -->
-          <article class="project-card reveal" data-category="java">
-            <div class="project-top">
-              <span class="project-type">Academic Team Project</span>
-              <span class="date-badge-sm">Sep 2025 &ndash; Feb 2026</span>
-            </div>
-            <h3>Train Tracking System</h3>
-            <p>
-              Object-oriented Java application managing train locations, routes, stations, schedules,
-              and delay records with a normalized MySQL relational schema and JDBC integration.
-              Delivered in a 3-member team with unit testing and faculty commendation.
-            </p>
-            <div class="tag-row">
-              <span>Core Java</span>
-              <span>JDBC</span>
-              <span>MySQL</span>
-              <span>SQL</span>
-              <span>OOP</span>
-              <span>Eclipse</span>
-            </div>
-            <div class="project-links">
-              <span class="muted-note">Academic Prototype &middot; Team of 3</span>
-            </div>
-          </article>
+            <!-- Card 3: Nani's Wisdom API -->
+            <article class="deck-card theme-pink" data-index="3">
+              <div class="deck-glow" aria-hidden="true"></div>
+              <div class="deck-top">
+                <span class="deck-num">04 / 05</span>
+                <span class="deck-live"><i class="pulse-dot"></i>Live</span>
+              </div>
+              <h3>Nani's Wisdom API</h3>
+              <p class="deck-desc">
+                Clean Node.js &amp; Express REST API service with modular routing and middleware,
+                serving structured endpoints live on Render.
+              </p>
+              <div class="deck-tags">
+                <span>Node.js</span><span>Express</span><span>REST API</span><span>JavaScript</span>
+              </div>
+              <div class="deck-actions">
+                <a href="https://nanis-wisdom-api.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live API ↗</a>
+                <a href="https://github.com/gunanaidu1430-web/nanis-wisdom-api" target="_blank" rel="noopener noreferrer" class="btn-card ghost">GitHub ↗</a>
+              </div>
+            </article>
+
+            <!-- Card 4: Train Tracking System -->
+            <article class="deck-card theme-blue" data-index="4">
+              <div class="deck-glow" aria-hidden="true"></div>
+              <div class="deck-top">
+                <span class="deck-num">05 / 05</span>
+                <span class="deck-badge">Academic &middot; 2025&ndash;26</span>
+              </div>
+              <h3>Train Tracking System</h3>
+              <p class="deck-desc">
+                Object-oriented Core Java application tracking train routes, stations, schedules,
+                and delays with normalized MySQL schema &amp; JDBC. Built in a 3-member team with faculty commendation.
+              </p>
+              <div class="deck-tags">
+                <span>Core Java</span><span>JDBC</span><span>MySQL</span><span>OOP</span><span>Eclipse</span>
+              </div>
+              <div class="deck-actions">
+                <span class="btn-card disabled">Team of 3 &middot; Unit Tested</span>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow next" id="carousel-next" type="button" aria-label="Next project">›</button>
         </div>
 
-        <p class="projects-footnote reveal">
-          Note: Free Render web services sleep after 15 minutes of inactivity and take ~30&ndash;60s to wake on the first request.
-          Explore all repositories on <a href="https://github.com/gunanaidu1430-web?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>.
+        <div class="carousel-dots" id="carousel-dots" aria-label="Project slide indicators"></div>
+        <p class="carousel-note">
+          Free Render web services sleep after 15 min idle (~30&ndash;60s wake time). View all repos on
+          <a href="https://github.com/gunanaidu1430-web?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub ↗</a>.
         </p>
       </div>
     </section>
 
-    <!-- ===== Skills ===== -->
-    <section class="section section-alt" id="skills">
+    <!-- ===== MY TOOLKIT — PARTICLE DOT-MATRIX CANVAS ===== -->
+    <section class="section toolkit-section" id="toolkit">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">04 / Skills</span>
-          <h2>Technical Stack</h2>
+        <div class="toolkit-head reveal">
+          <div>
+            <span class="eyebrow">03 / CAPABILITIES</span>
+            <h2 class="editorial-title">My <em class="serif-accent">Toolkit.</em></h2>
+          </div>
+
+          <div class="toolkit-tabs" role="tablist" aria-label="Toolkit categories">
+            <button type="button" class="toolkit-tab active" data-word="JAVA" data-key="java">JAVA</button>
+            <button type="button" class="toolkit-tab" data-word="AI/ML" data-key="ai">AI / ML</button>
+            <button type="button" class="toolkit-tab" data-word="WEB" data-key="web">WEB</button>
+            <button type="button" class="toolkit-tab" data-word="CLOUD" data-key="cloud">CLOUD</button>
+          </div>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-card reveal">
-            <h3>Backend &amp; Java</h3>
-            <div class="chip-grid">
-              <span>Core Java</span>
-              <span>OOP</span>
-              <span>Spring</span>
-              <span>Spring Boot</span>
-              <span>REST APIs</span>
-              <span>JDBC</span>
-              <span>JWT Auth</span>
-              <span>Node.js / Express</span>
+        <div class="toolkit-stage reveal">
+          <canvas id="particle-word" aria-label="Animated toolkit word"></canvas>
+          <div class="toolkit-details" id="toolkit-details"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE, EDUCATION (WITH VERIFIED SCORES) & CERTIFICATIONS ===== -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-center reveal">
+          <span class="eyebrow">04 / EXPERIENCE &amp; EDUCATION</span>
+          <h2 class="editorial-title center">
+            My <em class="serif-accent">journey.</em>
+          </h2>
+        </div>
+
+        <div class="journey-grid">
+          <!-- Experience Column -->
+          <div class="journey-col reveal">
+            <h3 class="col-heading">Experience</h3>
+            <article class="glass-card featured-glass">
+              <div class="gc-top">
+                <div>
+                  <h4>Full Stack Development Intern</h4>
+                  <p class="gc-sub">DecodeLabs &middot; Hyderabad, India</p>
+                </div>
+                <span class="pill-date">Aug &ndash; Sep 2026</span>
+              </div>
+              <ul class="clean-list">
+                <li>Built backend REST APIs in <strong>Java &amp; Spring Boot</strong> with MySQL/PostgreSQL for product, cart, and order management.</li>
+                <li>Implemented <strong>JWT authentication</strong> &amp; admin dashboard; integrated React frontend.</li>
+                <li>Tested endpoints in <strong>Postman</strong>, used Git/GitHub, and deployed on <strong>Render</strong>.</li>
+              </ul>
+            </article>
+
+            <h3 class="col-heading mt-lg">Certifications &amp; Hackathons</h3>
+            <div class="mini-cert-stack">
+              <div class="mini-cert">
+                <span class="cert-code">FSP/2026/6/10297570</span>
+                <strong>Artificial Intelligence &amp; Machine Learning</strong>
+                <small>Certificate Program &middot; FutureSkills Prime</small>
+              </div>
+              <div class="mini-cert">
+                <span class="cert-code">FSP/2026/6/10297551</span>
+                <strong>Cloud Computing Engineering (Azure / AWS)</strong>
+                <small>Certificate Program &middot; FutureSkills Prime</small>
+              </div>
+              <div class="mini-cert">
+                <span class="cert-code">FSP/2026/6/10297527</span>
+                <strong>Data Science for Beginners</strong>
+                <small>Certificate Program &middot; FutureSkills Prime</small>
+              </div>
+              <div class="mini-cert accent-cert">
+                <span class="cert-code">HACKATHON</span>
+                <strong>BizHack Hackathon — Salesforce</strong>
+                <small>Anurag University (Participation Certificate)</small>
+              </div>
+              <div class="mini-cert">
+                <span class="cert-code">2024</span>
+                <strong>Salesforce Trailhead &middot; Infosys Springboard</strong>
+                <small>Foundational CRM &amp; Technology Fundamentals</small>
+              </div>
             </div>
           </div>
 
-          <div class="skill-card reveal">
-            <h3>Databases</h3>
-            <div class="chip-grid">
-              <span>PostgreSQL</span>
-              <span>MySQL</span>
-              <span>SQLite</span>
-              <span>SQL</span>
-              <span>DBMS</span>
-              <span>Schema Design</span>
-            </div>
-          </div>
+          <!-- Education Column -->
+          <div class="journey-col reveal">
+            <h3 class="col-heading">Education</h3>
+            <div class="edu-timeline">
+              <article class="glass-card edu-card">
+                <div class="gc-top">
+                  <div>
+                    <h4>B.Tech — Information Technology</h4>
+                    <p class="gc-sub">Anurag University, Hyderabad, Telangana</p>
+                  </div>
+                  <span class="pill-date">2023 &ndash; 2027</span>
+                </div>
+                <p class="edu-note">
+                  Expected May 2027 &middot; Core coursework: Data Structures, OOP, DBMS,
+                  Computer Networks, Operating Systems, Web Technologies.
+                </p>
+                <div class="edu-score-row">
+                  <span class="score-chip">Ongoing &middot; IT Club Member</span>
+                </div>
+              </article>
 
-          <div class="skill-card reveal">
-            <h3>Frontend &amp; Languages</h3>
-            <div class="chip-grid">
-              <span>React</span>
-              <span>JavaScript</span>
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>Python</span>
-              <span>C / C++ (Basics)</span>
-            </div>
-          </div>
+              <article class="glass-card edu-card">
+                <div class="gc-top">
+                  <div>
+                    <h4>Intermediate (Class XII &mdash; MPC)</h4>
+                    <p class="gc-sub">Pragati Junior College, Tanuku, Andhra Pradesh</p>
+                  </div>
+                  <span class="pill-date subtle">2021 &ndash; 2023</span>
+                </div>
+                <p class="edu-note">
+                  Board of Intermediate Education, AP &middot; English Medium &middot; Passed March 2023
+                </p>
+                <div class="edu-score-row">
+                  <span class="score-chip highlight">701 / 1000</span>
+                  <span class="score-chip">70.1%</span>
+                  <span class="score-chip">Grade B</span>
+                </div>
+                <div class="score-bar"><span style="width: 70.1%"></span></div>
+              </article>
 
-          <div class="skill-card reveal">
-            <h3>AI / ML &amp; Data</h3>
-            <div class="chip-grid">
-              <span>TensorFlow</span>
-              <span>Keras</span>
-              <span>Deep Learning (DNN)</span>
-              <span>scikit-learn</span>
-              <span>Pandas</span>
-              <span>NumPy</span>
-            </div>
-          </div>
-
-          <div class="skill-card reveal skill-wide">
-            <h3>Tools &amp; Engineering Practices</h3>
-            <div class="chip-grid">
-              <span>Git</span>
-              <span>GitHub</span>
-              <span>Postman (API Testing)</span>
-              <span>Docker</span>
-              <span>Render</span>
-              <span>GitHub Pages</span>
-              <span>VS Code</span>
-              <span>Eclipse IDE</span>
-              <span>SDLC</span>
-              <span>Salesforce CRM</span>
+              <article class="glass-card edu-card">
+                <div class="gc-top">
+                  <div>
+                    <h4>Secondary School Certificate (Class X)</h4>
+                    <p class="gc-sub">GVSR ZPP High School, Tadiparru, West Godavari</p>
+                  </div>
+                  <span class="pill-date subtle">2020 &ndash; 2021</span>
+                </div>
+                <p class="edu-note">
+                  Board of Secondary Education, AP &middot; English Medium &middot; Passed June 2021
+                </p>
+                <div class="edu-score-row">
+                  <span class="score-chip highlight">463 / 600</span>
+                  <span class="score-chip">77.2%</span>
+                  <span class="score-chip">First Division</span>
+                </div>
+                <div class="score-bar"><span style="width: 77.2%"></span></div>
+              </article>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== Education ===== -->
-    <section class="section" id="education">
+    <!-- ===== ORBITAL NETWORK HUB ===== -->
+    <section class="section network-section" id="network">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">05 / Education</span>
-          <h2>Academic Background</h2>
+        <div class="section-center reveal">
+          <span class="eyebrow">05 / ECOSYSTEM</span>
+          <h2 class="editorial-title center">
+            Around the <em class="serif-accent">web.</em>
+          </h2>
         </div>
 
-        <div class="timeline">
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content card">
-              <div class="timeline-head">
-                <div>
-                  <h3>B.Tech in Information Technology</h3>
-                  <p class="timeline-org">Anurag University &middot; Hyderabad, Telangana</p>
-                </div>
-                <span class="date-badge">2023 &ndash; Expected May 2027</span>
-              </div>
-              <p class="card-body-copy">
-                Relevant coursework: Data Structures, Object-Oriented Programming, Database Management Systems,
-                Computer Networks, Operating Systems, Software Development &amp; Web Technologies.
-              </p>
-            </div>
-          </article>
+        <div class="constellation reveal">
+          <svg class="constellation-lines" viewBox="0 0 800 380" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="400" y1="190" x2="135" y2="85" />
+            <line x1="400" y1="190" x2="665" y2="85" />
+            <line x1="400" y1="190" x2="115" y2="285" />
+            <line x1="400" y1="190" x2="685" y2="285" />
+            <line x1="400" y1="190" x2="400" y2="335" />
+          </svg>
 
-          <article class="timeline-item reveal">
-            <div class="timeline-marker muted-marker" aria-hidden="true"></div>
-            <div class="timeline-content card compact-card">
-              <div class="timeline-head">
-                <div>
-                  <h3>Class XII &mdash; Intermediate (MPC)</h3>
-                  <p class="timeline-org">Pragathi Junior College &middot; Tanuku, Andhra Pradesh</p>
-                </div>
-                <span class="date-badge subtle">2021 &ndash; 2023</span>
-              </div>
+          <div class="center-node">
+            <div class="center-node-inner">
+              <span>GSR</span>
+              <small>Open to 2027</small>
             </div>
-          </article>
+          </div>
 
-          <article class="timeline-item reveal">
-            <div class="timeline-marker muted-marker" aria-hidden="true"></div>
-            <div class="timeline-content card compact-card">
-              <div class="timeline-head">
-                <div>
-                  <h3>Class X &mdash; Secondary School Certificate (SSC)</h3>
-                  <p class="timeline-org">GVSR ZPHS Secondary School &middot; West Godavari, Andhra Pradesh</p>
-                </div>
-                <span class="date-badge subtle">2020 &ndash; 2021</span>
-              </div>
-            </div>
-          </article>
+          <a href="https://github.com/gunanaidu1430-web" target="_blank" rel="noopener noreferrer" class="orbit-node n-tl">
+            <strong>GitHub</strong>
+            <span>8 Repositories</span>
+          </a>
+          <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer" class="orbit-node n-tr">
+            <strong>LinkedIn</strong>
+            <span>Connect &amp; Message</span>
+          </a>
+          <a href="https://lifespan-ai.onrender.com" target="_blank" rel="noopener noreferrer" class="orbit-node n-bl">
+            <strong>LifeSpan AI</strong>
+            <span>Live ML App</span>
+          </a>
+          <a href="https://loka-frontend-b9yb.onrender.com" target="_blank" rel="noopener noreferrer" class="orbit-node n-br">
+            <strong>LOKA Store</strong>
+            <span>Full-Stack Live</span>
+          </a>
+          <a href="https://gunanaidu1430-web.github.io/studio-amara/" target="_blank" rel="noopener noreferrer" class="orbit-node n-bc">
+            <strong>Studio Amara</strong>
+            <span>Live Web Site</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ===== Certifications & Achievements ===== -->
-    <section class="section section-alt" id="certifications">
+    <!-- ===== LET'S CONNECT ===== -->
+    <section class="section contact-section" id="contact">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">06 / Certifications &amp; Achievements</span>
-          <h2>Verified Learning &amp; Hackathons</h2>
-        </div>
-
-        <div class="cert-grid">
-          <article class="cert-card reveal">
-            <span class="cert-id">FSP/2026/6/10297570</span>
-            <h3>Artificial Intelligence &amp; Machine Learning</h3>
-            <p>Certificate Program &middot; FutureSkills Prime</p>
-          </article>
-
-          <article class="cert-card reveal">
-            <span class="cert-id">FSP/2026/6/10297551</span>
-            <h3>Cloud Computing Engineering (Azure / AWS)</h3>
-            <p>Certificate Program &middot; FutureSkills Prime</p>
-          </article>
-
-          <article class="cert-card reveal">
-            <span class="cert-id">FSP/2026/6/10297527</span>
-            <h3>Data Science for Beginners</h3>
-            <p>Certificate Program &middot; FutureSkills Prime</p>
-          </article>
-
-          <article class="cert-card highlight-cert reveal">
-            <span class="cert-id">Hackathon</span>
-            <h3>BizHack Hackathon &mdash; Salesforce</h3>
-            <p>Conducted by Salesforce at Anurag University (Participation Certificate)</p>
-          </article>
-
-          <article class="cert-card reveal">
-            <span class="cert-id">2024</span>
-            <h3>Salesforce Trailhead &mdash; Foundational Modules</h3>
-            <p>CRM fundamentals, data model management &amp; automation basics</p>
-          </article>
-
-          <article class="cert-card reveal">
-            <span class="cert-id">2024</span>
-            <h3>Technology Fundamentals</h3>
-            <p>Infosys Springboard &middot; Software engineering principles &amp; programming logic</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Contact ===== -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-panel reveal">
-          <div class="contact-copy">
-            <span class="eyebrow">07 / Contact</span>
-            <h2>Let's build something reliable together</h2>
-            <p>
-              I'm actively looking for <strong>Java Developer</strong>, <strong>Spring Boot Backend</strong>,
-              or <strong>Entry-Level Software Engineer</strong> opportunities (graduating 2027).
-              Feel free to reach out for roles, internships, or collaboration.
+        <div class="connect-grid reveal">
+          <div class="connect-left">
+            <span class="eyebrow">06 / CONTACT</span>
+            <h2 class="editorial-title xl">
+              <em class="serif-accent">Let's</em><br />
+              connect.
+            </h2>
+            <p class="connect-copy">
+              Seeking <strong>Java Developer</strong>, <strong>Spring Boot Backend</strong>,
+              or <strong>Entry-Level Software Engineer</strong> roles (graduating 2027).
+              Always happy to talk backend architecture, AI projects, or internships.
             </p>
-            <div class="contact-actions">
-              <a href="mailto:gunarangineedi@gmail.com" class="btn btn-primary">Email Me</a>
-              <button type="button" class="btn btn-secondary" id="copy-email" data-email="gunarangineedi@gmail.com">
-                Copy Email
-              </button>
+            <div class="social-pills">
+              <a href="mailto:gunarangineedi@gmail.com">Email</a>
+              <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/gunanaidu1430-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="tel:+918074797938">Call</a>
             </div>
           </div>
 
-          <div class="contact-links">
-            <a href="mailto:gunarangineedi@gmail.com" class="contact-item">
-              <span class="contact-label">Email</span>
-              <span class="contact-value">gunarangineedi@gmail.com</span>
-            </a>
-            <a href="tel:+918074797938" class="contact-item">
-              <span class="contact-label">Phone</span>
-              <span class="contact-value">+91 8074797938</span>
-            </a>
-            <a href="https://www.linkedin.com/in/rangineedi-guna-shekhar-8aa041322" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <span class="contact-label">LinkedIn</span>
-              <span class="contact-value">rangineedi-guna-shekhar-8aa041322 ↗</span>
-            </a>
-            <a href="https://github.com/gunanaidu1430-web" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <span class="contact-label">GitHub</span>
-              <span class="contact-value">github.com/gunanaidu1430-web ↗</span>
-            </a>
+          <div class="connect-card">
+            <form id="contact-form">
+              <div class="field">
+                <label for="sender-name">Your Name</label>
+                <input id="sender-name" type="text" placeholder="Alex / Hiring Manager" required />
+              </div>
+              <div class="field">
+                <label for="sender-msg">Message</label>
+                <textarea id="sender-msg" rows="4" placeholder="Hi Guna, let's chat about a Java Developer opportunity..." required></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-glow full">Send via Email ↗</button>
+                <button type="button" class="btn btn-glass" id="copy-email" data-email="gunarangineedi@gmail.com">Copy Email</button>
+              </div>
+            </form>
+            <div class="direct-info">
+              <span>gunarangineedi@gmail.com</span>
+              <span>+91 8074797938</span>
+            </div>
           </div>
         </div>
       </div>
@@ -642,7 +621,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p>&copy; <span id="year">2026</span> Guna Shekhar Rangineedi</p>
-      <p class="footer-note">Built with HTML, CSS &amp; JavaScript &middot; Hosted on GitHub Pages</p>
+      <p>Crafted with HTML, CSS, Canvas &amp; JS &middot; Hosted on GitHub Pages</p>
     </div>
   </footer>
 
